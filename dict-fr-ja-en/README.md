@@ -18,14 +18,6 @@ open "dict-fr-ja-en/AutoCNDictionary.popclipext"
 
 或双击 `AutoCNDictionary.popclipext` 目录。
 
-## 打包分享
-
-```sh
-ditto -c -k --sequesterRsrc --keepParent \
-  "AutoCNDictionary.popclipext" \
-  "AutoCNDictionary.zip"
-```
-
 ## 注意
 
 中文和日文共用汉字，因此含汉字的选中内容会优先走 Jisho 日文词典。

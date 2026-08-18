@@ -1,0 +1,17 @@
+# 非 PopClip 扩展的工作区目录
+.serena/
+.spec-workflow/
+
+# macOS 系统文件
+.DS_Store
+*.swp
+*.swo
+*~
+
+# 打包分享产物（按需重新生成）
+*.zip
+
+# 编辑器 / IDE 临时文件
+.idea/
+.vscode/
+*.code-workspace
